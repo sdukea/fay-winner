@@ -1,0 +1,3 @@
+The MIT license in LICENSE covers the code I wrote in this repository. It does not cover:
+
+- The Neon agent skills in .agents/skills, which come from https://github.com/neondatabase/agent-skills and keep their own terms.
